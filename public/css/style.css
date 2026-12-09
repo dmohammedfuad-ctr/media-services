@@ -1,0 +1,10 @@
+body { font-family: Arial, sans-serif; background: #eef2f7; margin: 0; padding: 20px; }
+.card { max-width: 420px; margin: 40px auto; background: #fff; padding: 24px; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,.1); }
+.wide { max-width: 640px; }
+h1 { font-size: 22px; margin-top: 0; color: #1f3864; }
+h2 { font-size: 18px; color: #333; }
+label { display: block; margin: 12px 0 4px; font-weight: bold; }
+input, select, textarea { width: 100%; padding: 8px; box-sizing: border-box; border: 1px solid #bbb; border-radius: 6px; }
+button { margin-top: 16px; padding: 10px 18px; background: #1f3864; color: #fff; border: 0; border-radius: 6px; cursor: pointer; }
+.error { background: #fdecea; color: #b71c1c; padding: 10px; border-radius: 6px; }
+.success { background: #e8f5e9; color: #1b5e20; padding: 10px; border-radius: 6px; }
