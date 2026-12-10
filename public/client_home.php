@@ -23,6 +23,7 @@ if (!$auth->hasRole('Client')) {
 <div class="card">
     <h1>Welcome, <?= htmlspecialchars($_SESSION['full_name']) ?></h1>
     <p>You are logged in as <strong>Client</strong>.</p>
+    <p><a href="request_new.php">Submit a new service request</a></p>
     <p><a href="logout.php">Log out</a></p>
 </div>
 </body>
